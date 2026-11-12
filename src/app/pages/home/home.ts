@@ -29,27 +29,6 @@ export class Home {
       console.log('Route parameters changed:', params);
       this.collectionHandle.set(params.get('collectionHandle'));
       this.titleCollection.set(params.get('titleCollection'));
-      // match pattern collection handle to current shopify tags
-      switch (this.collectionHandle()) {
-        case 'mouse-pads':
-          this.collectionHandle.set('Mouse Pad');
-          break;
-        case 'tars':
-          this.collectionHandle.set('Tasa');
-          break;
-        case 'plush':
-          this.collectionHandle.set('Peluches');
-          break;
-        case 'cup-holder':
-          this.collectionHandle.set('Portavasos');
-          break;
-        case 'microfiber':
-        case 'microfibras':
-          this.collectionHandle.set('microfibra');
-          break;
-        //default:
-        //  this.collectionHandle.set('');
-      }
 
       //validate empty titleCollection
       if (this.titleCollection() == '' || this.titleCollection() == null) {
