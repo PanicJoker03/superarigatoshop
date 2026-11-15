@@ -1,9 +1,9 @@
 {
   "name": "superarigatoshop",
-  "version": "1.2.2",
+  "version": "1.2.3",
   
   "scripts": {
-    "start": "ng serve superarigatoshop --host 0.0.0.0 --port 4300",
+    "start": "ng serve superarigatoshop --host 0.0.0.0 --port 4300 --poll=2000",
     "test": "ng test",
     "ng": "ng",
     "build": "ng build",
